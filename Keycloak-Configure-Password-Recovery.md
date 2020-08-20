@@ -8,7 +8,7 @@
 * Put in the configuration settings of an email you want the keycloak to use. According to the configuration of your email provider enable SSL, StartTLS and authentication. After enabling authentication, you will have to put in the credentials. You can see a sample configuration for gmail below.
 * Test the configuration using the Test Connection button on the upper right. You should see connection successful notification.
 
-![Sample configuration](figures/sample_email_config.png)
+![Sample configuration](figures/sample_email_config_all.png)
 * Save
 * Go to the login tab
 * Click on the button next to Forgot password to enable it and save
